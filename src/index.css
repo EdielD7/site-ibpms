@@ -9,7 +9,7 @@
   --color-surface-0: #ffffff;
   --color-surface-100: #ede9e3;
 
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
 
   --radius-md: 8px;
 
@@ -67,5 +67,29 @@
       --text-lead: 1.25rem;
       --text-lead--line-height: 1.5rem;
     }
+  }
+}
+
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    background-color: var(--color-surface-0);
+    color: var(--color-primary-900);
+    font-family: var(--font-sans);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary-700);
+    outline-offset: 2px;
+  }
+
+  [data-tema="escuro"] :focus-visible,
+  [data-tema="escuro"]:focus-visible {
+    outline-color: var(--color-accent-500);
   }
 }
