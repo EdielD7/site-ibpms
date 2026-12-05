@@ -94,7 +94,7 @@ export const conteudo = {
       email: 'institutoibpms@gmail.com',
       horario: 'Segunda - Sexta 09:00 - 17:00',
     },
-    copyright: '2026 Instituto Bíblico Pentecostal Monte Sinai. Todos os direitos reservados.',
+    copyright: 'Instituto Bíblico Pentecostal Monte Sinai. Todos os direitos reservados.',
   },
 
   moduloPopup: {

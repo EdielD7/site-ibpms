@@ -1,3 +1,5 @@
+import Cta from './components/Cta'
+import Footer from './components/Footer'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import Metodologia from './components/Metodologia'
@@ -13,7 +15,9 @@ function App() {
         <Sobre />
         <Metodologia />
         <Modulos />
+        <Cta />
       </main>
+      <Footer />
     </>
   )
 }
