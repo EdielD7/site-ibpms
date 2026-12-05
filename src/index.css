@@ -33,6 +33,7 @@
   --spacing-capa-gap: 32px;
   --spacing-seta-w: 24px;
   --spacing-seta-h: 120px;
+  --spacing-seta-respiro: 8px;
 
   /* Escala de texto: valores mobile; a partir de lg são sobrescritos abaixo */
   --text-display: 2rem;

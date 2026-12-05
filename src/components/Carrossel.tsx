@@ -57,7 +57,7 @@ export default function Carrossel({ modulos, rotulo, onSelecionar }: Props) {
     <div role="region" aria-label={rotulo} className="relative">
       <div
         ref={trilho}
-        className="flex w-full snap-x snap-mandatory gap-capa-gap overflow-x-auto [scrollbar-width:none] lg:w-carrossel [&::-webkit-scrollbar]:hidden"
+        className="flex w-full snap-x snap-mandatory gap-capa-gap lg:scroll-ps-[calc(var(--spacing-seta-w)+var(--spacing-seta-respiro))] overflow-x-auto [scrollbar-width:none] lg:w-carrossel [&::-webkit-scrollbar]:hidden"
       >
         {modulos.map((modulo) => (
           <button
