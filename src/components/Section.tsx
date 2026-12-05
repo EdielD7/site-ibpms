@@ -21,9 +21,9 @@ export default function Section({ id, tone = 'light', className = '', children }
     <section
       id={id}
       data-tema={tone === 'dark' ? 'escuro' : undefined}
-      className={`py-section-y ${tones[tone]}`}
+      className={`py-section-y ${tones[tone]} ${className}`}
     >
-      <Container className={className}>{children}</Container>
+      <Container>{children}</Container>
     </section>
   )
 }

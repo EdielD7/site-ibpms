@@ -21,7 +21,11 @@
   --spacing-hero-bottom: 111px;
   --spacing-divisor: 6.4rem;
   --container-site: 968px; /* variavel "container" do Figma (968) */
+  --spacing-fade: 111px;
   --container-hero: 624px;
+  --container-sobre-img: 456px;
+  --container-metodologia-img: 652px;
+  --container-metodologia-texto: 504px;
   --container-hero-title: 522px;
 
   /* Escala de texto: valores mobile; a partir de lg são sobrescritos abaixo */
