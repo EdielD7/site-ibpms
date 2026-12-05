@@ -27,6 +27,12 @@
   --container-metodologia-img: 652px;
   --container-metodologia-texto: 504px;
   --container-hero-title: 522px;
+  --container-carrossel: 936px;
+  --spacing-capa-w: 186px;
+  --spacing-capa-h: 248px;
+  --spacing-capa-gap: 32px;
+  --spacing-seta-w: 24px;
+  --spacing-seta-h: 120px;
 
   /* Escala de texto: valores mobile; a partir de lg são sobrescritos abaixo */
   --text-display: 2rem;
