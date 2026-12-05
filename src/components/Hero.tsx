@@ -12,7 +12,7 @@ export default function Hero() {
         srcSet="/img/hero-fundo-1280.webp 1280w, /img/hero-fundo-1920.webp 1920w"
         sizes="100vw"
         width={1920}
-        height={1281}
+        height={756}
         alt=""
         fetchPriority="high"
         className="absolute inset-0 size-full object-cover object-bottom"
