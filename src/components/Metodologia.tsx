@@ -10,7 +10,7 @@ export default function Metodologia() {
 
   return (
     <Section id="metodologia" tone="surface" className="relative overflow-hidden">
-      <div className="flex max-w-metodologia-texto flex-col gap-6">
+      <div className="flex max-w-metodologia-texto flex-col gap-6 lg:pr-fade min-[1440px]:pr-0">
         <div className="flex flex-col gap-8">
           <h2 className="text-h2">{titulo}</h2>
           <p className="text-body-lg">
