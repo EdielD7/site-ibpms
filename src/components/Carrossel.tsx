@@ -6,7 +6,7 @@ import type { Modulo } from '../data/modulos'
 type Props = {
   modulos: Modulo[]
   rotulo: string
-  onSelecionar?: (modulo: Modulo) => void
+  onSelecionar?: (modulo: Modulo, gatilho: HTMLElement) => void
 }
 
 const CAPAS_POR_ROLAGEM = 4
@@ -63,7 +63,7 @@ export default function Carrossel({ modulos, rotulo, onSelecionar }: Props) {
           <button
             key={modulo.slug}
             type="button"
-            onClick={() => onSelecionar?.(modulo)}
+            onClick={(e) => onSelecionar?.(modulo, e.currentTarget)}
             className="h-capa-h w-capa-w shrink-0 cursor-pointer snap-start overflow-hidden rounded-md"
           >
             <img

@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef } from 'react'
+import { useEffect, useId, useRef, type RefObject } from 'react'
 import Button from './Button'
 import IconX from './icons/IconX'
 import { conteudo } from '../data/conteudo'
@@ -7,10 +7,11 @@ import type { Modulo } from '../data/modulos'
 
 type Props = {
   modulo: Modulo | null
+  retorno?: RefObject<HTMLElement | null>
   onFechar: () => void
 }
 
-export default function Modal({ modulo, onFechar }: Props) {
+export default function Modal({ modulo, retorno, onFechar }: Props) {
   const dialog = useRef<HTMLDialogElement>(null)
   const idTitulo = useId()
   const { fechar, paginas, botao } = conteudo.modal
@@ -29,7 +30,13 @@ export default function Modal({ modulo, onFechar }: Props) {
       ref={dialog}
       data-tema="escuro"
       aria-labelledby={idTitulo}
-      onClose={onFechar}
+      onClose={() => {
+        const foco = document.activeElement
+        if (!foco || foco === document.body || dialog.current?.contains(foco)) {
+          retorno?.current?.focus()
+        }
+        onFechar()
+      }}
       onClick={(e) => {
         if (e.target === e.currentTarget) e.currentTarget.close()
       }}
