@@ -1,3 +1,4 @@
+// Gerado por tools/gerar-modulos.mjs; não edite à mão.
 export type Ciclo = 1 | 2
 
 export type Modulo = {
