@@ -16,7 +16,6 @@ export const conteudo = {
 
   hero: {
     titulo: 'Quer transformar sua jornada teológica?',
-    // TODO confirmar com o cliente ("a Distância" no lugar de "à Distância")
     descricao:
       'Se você anseia por estudar teologia, mergulhar nas escrituras e cultivar uma vida cristã sólida e enriquecedora, o Instituto Bíblico Pentecostal Monte Sinai é o seu lugar! Proporcionamos uma ampla grade curricular de ensino em teologia na modalidade EAD (Ensino a Distância). Acesse agora e amplie seu conhecimento teológico.',
     botao: 'Comece Agora',
@@ -80,7 +79,6 @@ export const conteudo = {
 
   footer: {
     logo: 'IBPMS',
-    // TODO confirmar com o cliente ("Sinai" no lugar de "Sinal")
     descricao:
       'Instituto Bíblico Pentecostal Monte Sinai. Ensino com base na verdade da Bíblia e no Poder do Espírito Santo!',
     navegacao: {
