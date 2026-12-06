@@ -75,7 +75,7 @@ export const conteudo = {
     titulo: 'Pronto para iniciar sua jornada teológica?',
     descricao:
       'Crie sua conta na plataforma agora, escolha seu módulo e comece a se aprofundar nas Escrituras Sagradas.',
-    botao: 'Acessar Plataforma / Criar Conta',
+    botao: 'Acessar Plataforma',
   },
 
   footer: {
