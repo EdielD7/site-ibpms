@@ -29,6 +29,14 @@
   --container-hero-title: 522px;
   --container-carrossel: 936px;
   --container-cta-texto: 793px;
+  --container-modal: 650px;
+  --spacing-modal-fundo-h: 486px;
+  --spacing-modal-topo: 184px;
+  --background-image-gradient-modal: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--color-primary-800) 0%, transparent) 0%,
+    var(--color-primary-900) 58.65%
+  );
   --spacing-capa-w: 186px;
   --spacing-capa-h: 248px;
   --spacing-capa-gap: 32px;
@@ -92,6 +100,10 @@
     html {
       scroll-behavior: smooth;
     }
+  }
+
+  html:has(dialog[open]) {
+    overflow: hidden;
   }
 
   section[id] {

@@ -97,10 +97,9 @@ export const conteudo = {
     copyright: 'Instituto Bíblico Pentecostal Monte Sinai. Todos os direitos reservados.',
   },
 
-  moduloPopup: {
-    titulo: 'Bibliologia',
-    descricao:
-      'Trata de assuntos relacionados à Bíblia – livro sagrado que é a base confiável da Teologia.\nO conteúdo desta disciplina leva o aluno a uma melhor compreensão das Sagradas Escrituras, como a Palavra de Deus revelada ao homem.\nOs temas abordados são:\n- Características sobrenaturais da Bíblia; A formação do cânon bíblico;\n- Os períodos do AT e do NT;\n- Os livros do AT e do NT, e seus respectivos autores e temas.',
+  modal: {
+    fechar: 'Fechar',
+    paginas: 'páginas',
     botao: 'Adquirir Módulo',
   },
 }

@@ -1,10 +1,13 @@
+import { useState } from 'react'
 import Carrossel from './Carrossel'
+import Modal from './Modal'
 import Section from './Section'
 import { conteudo } from '../data/conteudo'
-import { modulosDoCiclo } from '../data/modulos'
+import { modulosDoCiclo, type Modulo } from '../data/modulos'
 
 export default function Modulos() {
   const { titulo, ciclos } = conteudo.modulos
+  const [selecionado, setSelecionado] = useState<Modulo | null>(null)
 
   return (
     <Section id="modulos" tone="dark">
@@ -17,14 +20,13 @@ export default function Modulos() {
               <Carrossel
                 rotulo={`Módulos do ${ciclo.rotulo}`}
                 modulos={modulosDoCiclo(i === 0 ? 1 : 2)}
-                onSelecionar={() => {
-                  // TODO abrir modal
-                }}
+                onSelecionar={setSelecionado}
               />
             </div>
           ))}
         </div>
       </div>
+      <Modal modulo={selecionado} onFechar={() => setSelecionado(null)} />
     </Section>
   )
 }
