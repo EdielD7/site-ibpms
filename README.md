@@ -54,4 +54,8 @@ Imagens otimizadas ficam em `public/img/` (hero, sobre, metodologia, capas e fun
 ## Créditos e direitos
 
 - Ícones: [Tabler Icons](https://tabler.io/icons), licença MIT.
-- Textos e capas dos módulos pertencem à Editora Sã Palavra. O uso está sujeito à autorização do titular dos direitos.
+- Textos e capas dos módulos são material da Editora Sã Palavra, adquirido pelo Instituto Bíblico Pentecostal Monte Sinai (IBPMS), que detém os direitos de uso do material neste site.
+
+## Dados dos módulos
+
+`src/data/modulos.ts` é gerado por um script a partir de um manual em Markdown. O script e a fonte ficam fora deste repositório.
