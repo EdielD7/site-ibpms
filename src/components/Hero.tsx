@@ -19,7 +19,7 @@ export default function Hero() {
       />
       <div aria-hidden="true" className="absolute inset-0 bg-primary-900/75" />
 
-      <Container className="relative">
+      <Container className="relative z-10">
         <div className="flex max-w-hero flex-col items-start">
           <h1 className="max-w-hero-title text-display">{conteudo.hero.titulo}</h1>
           <p className="mt-6 text-lead">{conteudo.hero.descricao}</p>
@@ -29,7 +29,7 @@ export default function Hero() {
         </div>
       </Container>
 
-      <DivisorCordilheira className="absolute inset-x-0 bottom-0 h-16 w-full lg:h-divisor" />
+      <DivisorCordilheira className="pointer-events-none absolute inset-x-0 bottom-0 h-16 w-full lg:h-divisor" />
     </section>
   )
 }
