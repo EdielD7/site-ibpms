@@ -17,7 +17,7 @@ export default function Hero() {
         fetchPriority="high"
         className="absolute inset-0 size-full object-cover object-bottom"
       />
-      <div aria-hidden="true" className="absolute inset-0 bg-primary-900/76" />
+      <div aria-hidden="true" className="absolute inset-0 bg-primary-900/75" />
 
       <Container className="relative">
         <div className="flex max-w-hero flex-col items-start">

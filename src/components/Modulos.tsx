@@ -16,7 +16,7 @@ export default function Modulos() {
   }
 
   return (
-    <Section id="modulos" tone="dark">
+    <Section id="modulos" tone="deep">
       <div className="flex flex-col gap-6">
         <h2 className="text-center text-h2">{titulo}</h2>
         <div className="flex flex-col gap-13">

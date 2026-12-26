@@ -3,7 +3,7 @@ import { conteudo } from '../data/conteudo'
 
 export default function Sobre() {
   return (
-    <Section id="sobre" className="pt-10">
+    <Section id="sobre" tone="gradient" className="pt-10">
       <div className="flex flex-col gap-12 lg:flex-row lg:items-start">
         <img
           src="/img/sobre-456.webp"
