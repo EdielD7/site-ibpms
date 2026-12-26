@@ -26,7 +26,7 @@ npm run lint     # análise estática com oxlint
 src/
 ├── components/   # seções da página (Header, Hero, Sobre, Metodologia,
 │   │             # Modulos, Cta, Footer) e peças (Button, Section,
-│   │             # Container, Carrossel, Modal, DivisorRasgado)
+│   │             # Container, Carrossel, Modal, DivisorCordilheira)
 │   └── icons/    # ícones SVG como componentes
 ├── data/         # conteudo.ts (textos), links.ts (URLs), modulos.ts (36 módulos)
 ├── index.css     # Tailwind, tokens em @theme e estilos base
