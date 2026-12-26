@@ -1,6 +1,6 @@
 import Button from './Button'
 import Container from './Container'
-import DivisorRasgado from './DivisorRasgado'
+import DivisorCordilheira from './DivisorCordilheira'
 import { conteudo } from '../data/conteudo'
 import { links } from '../data/links'
 
@@ -29,7 +29,7 @@ export default function Hero() {
         </div>
       </Container>
 
-      <DivisorRasgado className="absolute inset-x-0 bottom-0 h-16 text-surface-0 lg:h-divisor" />
+      <DivisorCordilheira className="absolute inset-x-0 bottom-0 h-16 w-full lg:h-divisor" />
     </section>
   )
 }
