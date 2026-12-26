@@ -95,6 +95,22 @@ export const conteudo = {
     copyright: 'Instituto Bíblico Pentecostal Monte Sinai. Todos os direitos reservados.',
   },
 
+  equipe: {
+    titulo: 'Direção',
+    membros: [
+      {
+        nome: 'Pr. Odilon de Freitas Bezerra',
+        cargo: 'Diretor Geral',
+        foto: '/img/equipe/odilon',
+      },
+      {
+        nome: 'Pr. Raimundo Mendes Ferreira',
+        cargo: 'Diretor Administrativo',
+        foto: '/img/equipe/mendes',
+      },
+    ],
+  },
+
   modal: {
     fechar: 'Fechar',
     paginas: 'páginas',

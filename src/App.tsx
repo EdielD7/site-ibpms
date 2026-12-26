@@ -1,4 +1,5 @@
 import Cta from './components/Cta'
+import Equipe from './components/Equipe'
 import Footer from './components/Footer'
 import Header from './components/Header'
 import Hero from './components/Hero'
@@ -21,6 +22,7 @@ function App() {
         <Sobre />
         <Metodologia />
         <Modulos />
+        <Equipe />
         <Cta />
       </main>
       <Footer />
