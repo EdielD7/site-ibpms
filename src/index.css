@@ -2,9 +2,10 @@
 
 @theme {
   --color-primary-900: #0f1f2f;
-  --color-primary-800: #0a2749;
-  --color-primary-700: #1e3957;
-  --color-primary-600: #293c50;
+  --color-primary-800: #162c42;
+  --color-primary-700: #1f3d5a;
+  --color-primary-600: #2f5478;
+  --color-primary-500: #3f6a94;
   --color-accent-500: #ffb915;
   --color-surface-0: #ffffff;
   --color-surface-100: #ede9e3;
