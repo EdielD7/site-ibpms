@@ -24,7 +24,8 @@
   --container-site: 968px; /* variavel "container" do Figma (968) */
   --spacing-fade: 111px;
   --container-hero: 624px;
-  --container-sobre-img: 456px;
+  --container-sobre-logo: 424px;
+  --container-sobre-logo-mobile: 280px;
   --container-metodologia-img: 652px;
   --container-metodologia-texto: 504px;
   --container-hero-title: 522px;

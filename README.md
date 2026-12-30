@@ -33,7 +33,7 @@ src/
 └── main.tsx
 ```
 
-Imagens otimizadas ficam em `public/img/` (hero, sobre, metodologia, capas, fundos de modal e equipe).
+Imagens otimizadas ficam em `public/img/` (hero, logo, metodologia, capas, fundos de modal e equipe).
 
 ## Decisões técnicas
 
